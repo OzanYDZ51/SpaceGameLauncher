@@ -1,0 +1,42 @@
+{
+  "name": "spacegame-launcher",
+  "version": "1.0.0",
+  "description": "SpaceGame Launcher - Auto-update launcher + game",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --publish never"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OzanYDZ51/SpaceGameLauncher"
+  },
+  "author": "OzanYDZ51",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16"
+  },
+  "build": {
+    "appId": "com.spacegame.launcher",
+    "productName": "SpaceGame Launcher",
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": true,
+      "allowToChangeInstallationDirectory": false,
+      "runAfterFinish": true
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*",
+      "assets/**/*"
+    ]
+  }
+}

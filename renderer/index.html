@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SpaceGame Launcher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Custom titlebar -->
+  <div class="titlebar">
+    <span class="titlebar-title">SPACEGAME LAUNCHER</span>
+    <div class="titlebar-controls">
+      <button class="titlebar-btn" id="btn-minimize">&#x2014;</button>
+      <button class="titlebar-btn titlebar-close" id="btn-close">&#x2715;</button>
+    </div>
+  </div>
+
+  <!-- Main content -->
+  <div class="container">
+    <!-- Logo area -->
+    <div class="logo-area">
+      <h1 class="game-title">SPACE<span class="accent">GAME</span></h1>
+      <div class="subtitle">MULTIPLAYER SPACE MMORPG</div>
+    </div>
+
+    <!-- Status panel -->
+    <div class="status-panel">
+      <div class="status-row">
+        <span class="label">STATUS</span>
+        <span class="value" id="status-text">Connexion au serveur...</span>
+      </div>
+      <div class="status-row">
+        <span class="label">LAUNCHER</span>
+        <span class="value" id="launcher-version">--</span>
+      </div>
+      <div class="status-row">
+        <span class="label">JEU</span>
+        <span class="value" id="game-version">--</span>
+      </div>
+    </div>
+
+    <!-- Progress bar -->
+    <div class="progress-container" id="progress-container" style="display: none;">
+      <div class="progress-label" id="progress-label">Mise a jour...</div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <div class="progress-text" id="progress-text">0%</div>
+    </div>
+
+    <!-- Action buttons -->
+    <div class="button-row">
+      <button class="btn btn-primary" id="btn-play" disabled>JOUER</button>
+      <button class="btn btn-danger" id="btn-uninstall" style="display: none;">DESINSTALLER</button>
+    </div>
+  </div>
+
+  <!-- Scanline overlay -->
+  <div class="scanlines"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
